@@ -1,25 +1,53 @@
 # Hi, I'm Saikiran 👋
 
-I’m a Junior Software Engineer focused on building production-style systems in Python—REST APIs, data pipelines, and practical apps. I enjoy writing clean, testable code, debugging performance issues, and shipping features end-to-end.
+Aspiring ML Engineer building end-to-end AI systems in Python.
+I focus on the full stack: model training → evaluation → serving via API → cloud deployment.
 
-Currently open to: SDE / Backend Python roles (New Grad / Junior)
+Currently learning: Core ML (sklearn, XGBoost) → Deep Learning (PyTorch) → MLOps
 
-## Core Skills
-Python • FastAPI/Flask • SQL • Docker • AWS fundamentals • Git/GitHub • REST APIs
+**Open to:** Junior ML Engineer / AI Engineer roles (new grad)
 
-## Featured Projects
-- Fraud Detection API (FastAPI + XGBoost + Docker)
-  Real-time fraud prediction service with request validation and reproducible Docker setup.  
-  https://github.com/Saikirangoudvennachad/fraud-detection-api
+---
 
-- Distributed Data Processing (PySpark ETL → Parquet)
-  Modular pipeline (ingest → validate → transform → load) with data quality checks and curated Parquet outputs.  
-  https://github.com/Saikirangoudvennachad/distributed-data-processing
+## Skills
 
-- Face Recognition Attendance (OpenCV + Tkinter + SQLite) 
-  Desktop app to enroll users, train a face model, and mark attendance using a simple UI.  
-  https://github.com/Saikirangoudvennachad/face-attendance-opencv
+**ML & AI**
+Python · scikit-learn · XGBoost · PyTorch (learning) · NumPy · Pandas · OpenCV
+
+**Deployment & MLOps**
+FastAPI · Docker · MLflow (learning) · REST APIs · Git/GitHub
+
+**Data & Infrastructure**
+PySpark · SQL · Parquet · ETL pipelines · AWS fundamentals
+
+---
+
+## Projects
+
+### Fraud Detection API
+Real-time fraud prediction service — FastAPI + XGBoost + Docker.
+Request validation, reproducible containerised setup, JSON inference endpoint.
+→ [github.com/Saikirangoudvennachad/fraud-detection-api](https://github.com/Saikirangoudvennachad/fraud-detection-api)
+
+### Distributed Data Processing (PySpark ETL)
+Production-style pipeline: ingest → validate → transform → load to Parquet.
+Modular stages, data quality checks, partitioned output.
+→ [github.com/Saikirangoudvennachad/distributed-data-processing](https://github.com/Saikirangoudvennachad/distributed-data-processing)
+
+### Face Recognition Attendance (OpenCV + SQLite)
+End-to-end desktop app: enroll → train face model → recognize → log attendance.
+→ [github.com/Saikirangoudvennachad/face-attendance-opencv](https://github.com/Saikirangoudvennachad/face-attendance-opencv)
+
+---
+
+## Currently building
+
+- Working through core ML algorithms (sklearn) + Kaggle competitions
+- PyTorch fundamentals — building CNNs from scratch
+- Next project: RAG chatbot with LangChain + FastAPI deployment
+
+---
 
 ## Links
-- LinkedIn: https://www.linkedin.com/in/vennachad-saikiran-768767219
-- GitHub: https://github.com/Saikirangoudvennachad
+
+LinkedIn → [linkedin.com/in/vennachad-saikiran-768767219](https://linkedin.com/in/vennachad-saikiran-768767219)
