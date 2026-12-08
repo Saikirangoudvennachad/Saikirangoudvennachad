@@ -35,7 +35,7 @@ A detection pipeline kept outside the web server: runs a Roboflow model over ove
 `Python` `Roboflow inference` `supervision` `OpenCV` `Pydantic`
 
 ### Also
-- [fraud-detection-api](https://github.com/Saikirangoudvennachad/fraud-detection-api): FastAPI + Pydantic inference service for a RandomForest classifier trained with SMOTE on synthetic imbalanced data.
+- [fraud-detection-api](https://github.com/Saikirangoudvennachad/fraud-detection-api): FastAPI + Pydantic inference service for a RandomForest classifier trained with SMOTE on synthetic imbalanced data; Dockerized, p95 6.5 ms.
 - [distributed-data-processing](https://github.com/Saikirangoudvennachad/distributed-data-processing): PySpark ETL with data-quality checks and date-partitioned Parquet output.
 - [face-attendance-opencv](https://github.com/Saikirangoudvennachad/face-attendance-opencv): desktop attendance app with webcam enrollment, OpenCV LBPH recognition and SQLite.
 
