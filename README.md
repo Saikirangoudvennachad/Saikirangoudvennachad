@@ -1,53 +1,48 @@
-# Hi, I'm Saikiran 👋
+# Saikiran Goud Vennachad
 
-Aspiring ML Engineer building end-to-end AI systems in Python.
-I focus on the full stack: model training → evaluation → serving via API → cloud deployment.
+**Software & Backend Engineer** · Python APIs, spatial data, applied computer vision
+West Haven, CT (NYC metro) · open to remote US or hybrid roles
 
-Currently learning: Core ML (sklearn, XGBoost) → Deep Learning (PyTorch) → MLOps
+I build backend services with **Python, FastAPI and PostgreSQL/PostGIS**, and the computer-vision and geometry pipelines that feed them, rooted in real commercial property-measurement work. Most of what I do is turning messy inputs (noisy segmentation masks, invalid polygons, duplicate detections) into data a system can trust.
 
-**Open to:** Junior ML Engineer / AI Engineer roles (new grad)
-
----
-
-## Skills
-
-**ML & AI**
-Python · scikit-learn · XGBoost · PyTorch (learning) · NumPy · Pandas · OpenCV
-
-**Deployment & MLOps**
-FastAPI · Docker · MLflow (learning) · REST APIs · Git/GitHub
-
-**Data & Infrastructure**
-PySpark · SQL · Parquet · ETL pipelines · AWS fundamentals
+**Portfolio:** [saikirangoudvennachad.github.io](https://saikirangoudvennachad.github.io) · **Resume:** [PDF](https://saikirangoudvennachad.github.io/resume.pdf) · **LinkedIn:** [saikiran-vennachad-768767219](https://www.linkedin.com/in/saikiran-vennachad-768767219) · **Email:** vennachadsaikiran@gmail.com
 
 ---
 
-## Projects
+## Now
 
-### Fraud Detection API
-Real-time fraud prediction service — FastAPI + XGBoost + Docker.
-Request validation, reproducible containerised setup, JSON inference endpoint.
-→ [github.com/Saikirangoudvennachad/fraud-detection-api](https://github.com/Saikirangoudvennachad/fraud-detection-api)
-
-### Distributed Data Processing (PySpark ETL)
-Production-style pipeline: ingest → validate → transform → load to Parquet.
-Modular stages, data quality checks, partitioned output.
-→ [github.com/Saikirangoudvennachad/distributed-data-processing](https://github.com/Saikirangoudvennachad/distributed-data-processing)
-
-### Face Recognition Attendance (OpenCV + SQLite)
-End-to-end desktop app: enroll → train face model → recognize → log attendance.
-→ [github.com/Saikirangoudvennachad/face-attendance-opencv](https://github.com/Saikirangoudvennachad/face-attendance-opencv)
+- **Software / Computer Vision Engineer, PropertyMeasure.ai** (Jan 2025 – present): Python workflows for aerial imagery processing, property feature extraction and polygon post-processing.
+- **Software Engineer, Executive Landscaping Inc.** (Jun 2026 – present): pre-bidding, property-measurement and proposal data workflows.
+- **M.S. Computer Science, Adelphi University** (May 2025).
 
 ---
 
-## Currently building
+## Featured projects
 
-- Working through core ML algorithms (sklearn) + Kaggle competitions
-- PyTorch fundamentals — building CNNs from scratch
-- Next project: RAG chatbot with LangChain + FastAPI deployment
+### [Aerial Segmentation Mask → Polygon Cleanup](https://github.com/Saikirangoudvennachad/aerial-polygon-cleanup)
+Turns noisy binary masks from overhead imagery into clean, low-vertex GeoJSON polygons. Morphological closing bridges branch gaps, small shadow holes are filled while real courtyards are kept, then topology-preserving RDP and a collinear pass remove staircase edges. Every run reports IoU against the cleaned mask.
+**Sample run:** 2,743 → 13 vertices (−99.5%), IoU 0.9928, ~9 ms.
+`Python` `OpenCV` `NumPy` `Shapely` `Pytest`
+
+### [Geospatial Parcel API](https://github.com/Saikirangoudvennachad/geospatial-parcel-api)
+FastAPI + PostGIS service that validates, repairs, optionally simplifies and stores property parcels, then serves them through GiST-indexed bounding-box search. Repair runs `ST_MakeValid` only when `ST_IsValid` fails; area is measured on the WGS84 ellipsoid.
+**Tests:** 42 passing against real PostGIS in CI. Simplifying a 2,000-vertex parcel at 0.5 m: 65 vertices, −97% payload, 0.16% area change.
+`FastAPI` `PostgreSQL 16 / PostGIS 3.4` `SQLAlchemy 2 (async)` `GeoAlchemy2` `Pydantic v2` `Docker Compose`
+
+### [Aerial Object Detection Workflow](https://github.com/Saikirangoudvennachad/aerial-detection-workflow)
+A detection pipeline kept outside the web server: runs a Roboflow model over overhead tiles, applies confidence gating, class filtering and NMS, and writes Pydantic-validated JSON a backend can ingest. An offline mock backend lets the test suite run with no GPU, network or API key.
+**Live run:** 15/15 cars correct, 1 false positive, ~10 misses, reported honestly. 46.8 ms CPU inference per 640² tile. 21 tests passing in CI.
+`Python` `Roboflow inference` `supervision` `OpenCV` `Pydantic`
+
+### Also
+- [fraud-detection-api](https://github.com/Saikirangoudvennachad/fraud-detection-api): FastAPI + Pydantic inference service for a RandomForest classifier trained with SMOTE on synthetic imbalanced data.
+- [distributed-data-processing](https://github.com/Saikirangoudvennachad/distributed-data-processing): PySpark ETL with data-quality checks and date-partitioned Parquet output.
+- [face-attendance-opencv](https://github.com/Saikirangoudvennachad/face-attendance-opencv): desktop attendance app with webcam enrollment, OpenCV LBPH recognition and SQLite.
 
 ---
 
-## Links
+## Stack
 
-LinkedIn → [linkedin.com/in/vennachad-saikiran-768767219](https://linkedin.com/in/vennachad-saikiran-768767219)
+**Backend & APIs:** Python (async) · FastAPI · Pydantic v2 · SQLAlchemy 2 · Pytest · Docker / Compose · GitHub Actions
+**Data & Spatial:** PostgreSQL · PostGIS · GiST indexing · GeoAlchemy2 · Shapely · GeoJSON · PySpark · SQL
+**Vision & Applied AI:** OpenCV · NumPy · PyTorch · Roboflow inference · supervision · scikit-learn
