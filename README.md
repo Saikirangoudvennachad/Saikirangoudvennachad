@@ -11,8 +11,8 @@ I build backend services with **Python, FastAPI and PostgreSQL/PostGIS**, and th
 
 ## Now
 
-- **Software / Computer Vision Engineer, PropertyMeasure.ai** (Jan 2025 – present): Python workflows for aerial imagery processing, property feature extraction and polygon post-processing behind **100+ customer measurement orders (~1.8-hour median turnaround)**.
-- **Software Engineer, Executive Landscaping Inc.** (Jun 2026 – present): pre-bidding, property-measurement and proposal data workflows.
+- **Software / Computer Vision Engineer, PropertyMeasure.ai** (Jan 2025 – present): Python workflows that turn aerial segmentation masks into valid polygons behind **100+ customer measurement orders (~1.8-hour median turnaround)**; aerial and blueprint measuring tools in React, Node and Firebase; Stripe Connect payments; 3,613 automated tests gating every build.
+- **Software Engineer, Executive Landscaping Inc.** (Jun 2026 – present): built Executive Ops, a production-planning app in Next.js, TypeScript and PostgreSQL on Azure (Bicep), with golden-number tests locking its formulas; pre-bidding and proposal data workflows.
 - **M.S. Computer Science, Adelphi University** (May 2025).
 
 ---
