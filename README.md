@@ -3,7 +3,7 @@
 **Software & Backend Engineer** · Python APIs, spatial data, applied computer vision
 West Haven, CT (NYC metro) · open to remote US or hybrid roles
 
-I build backend services with **Python, FastAPI and PostgreSQL/PostGIS**, and the computer-vision and geometry pipelines that feed them, rooted in real commercial property-measurement work. Most of what I do is turning messy inputs (noisy segmentation masks, invalid polygons, duplicate detections) into data a system can trust.
+I build production software for property measurement: customer-facing tools and payments in **React, Node and Firebase**, backend services in **Python, FastAPI and PostgreSQL/PostGIS**, and the computer-vision and geometry pipelines that feed them. Most of what I do is turning messy inputs (noisy segmentation masks, invalid polygons, duplicate detections) into data a system can trust.
 
 **Portfolio:** [saikirangoudvennachad.github.io](https://saikirangoudvennachad.github.io) · **Resume:** [PDF](https://saikirangoudvennachad.github.io/resume.pdf) · **LinkedIn:** [saikiran-vennachad-768767219](https://www.linkedin.com/in/saikiran-vennachad-768767219) · **Email:** vennachadsaikiran@gmail.com
 
@@ -11,7 +11,11 @@ I build backend services with **Python, FastAPI and PostgreSQL/PostGIS**, and th
 
 ## Now
 
-- **Software / Computer Vision Engineer, PropertyMeasure.ai** (Jan 2025 – present): Python workflows for aerial imagery processing, property feature extraction and polygon post-processing.
+- **Software / Computer Vision Engineer, PropertyMeasure.ai** (Jan 2025 – present, early-stage startup), primary contributor (~45% of main-repo commits) on React, Node and Firebase:
+  - Aerial and blueprint measuring tools (snapping, scale calibration, slope area, volume takeoff) behind **100+ customer orders at a ~1.8-hour median turnaround**.
+  - **Stripe Connect** card-on-file payments with refunds and idempotency; found and fixed a cross-tenant authorization flaw before launch.
+  - Crew scheduling with an offline crew app, used by a live customer to **schedule 165 jobs**.
+  - Python workflows that turn aerial segmentation masks into valid spatial polygons; 3,613 automated tests gate every build.
 - **Software Engineer, Executive Landscaping Inc.** (Jun 2026 – present): pre-bidding, property-measurement and proposal data workflows.
 - **M.S. Computer Science, Adelphi University** (May 2025).
 
@@ -44,5 +48,6 @@ A detection pipeline kept outside the web server: runs a Roboflow model over ove
 ## Stack
 
 **Backend & APIs:** Python (async) · FastAPI · Pydantic v2 · SQLAlchemy 2 · Pytest · Docker / Compose · GitHub Actions
+**Product & Full-stack:** React · Node.js · Firebase · Stripe Connect · AI-assisted development
 **Data & Spatial:** PostgreSQL · PostGIS · GiST indexing · GeoAlchemy2 · Shapely · GeoJSON · PySpark · SQL
 **Vision & Applied AI:** OpenCV · NumPy · PyTorch · Roboflow inference · supervision · scikit-learn
