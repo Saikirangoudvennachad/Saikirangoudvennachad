@@ -11,7 +11,7 @@ I build backend services with **Python, FastAPI and PostgreSQL/PostGIS**, and th
 
 ## Now
 
-- **Software / Computer Vision Engineer, PropertyMeasure.ai** (Jan 2025 – present): Python workflows for aerial imagery processing, property feature extraction and polygon post-processing.
+- **Software / Computer Vision Engineer, PropertyMeasure.ai** (Jan 2025 – present): Python workflows for aerial imagery processing, property feature extraction and polygon post-processing behind **100+ customer measurement orders (~1.8-hour median turnaround)**.
 - **Software Engineer, Executive Landscaping Inc.** (Jun 2026 – present): pre-bidding, property-measurement and proposal data workflows.
 - **M.S. Computer Science, Adelphi University** (May 2025).
 
